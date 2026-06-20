@@ -7,3 +7,11 @@ def f(x):
 # Function call
 result = f(3)
 print(result)  # Output: 9
+
+# Another example of a function that takes two arguments and returns their sum.
+def add(a, b):
+    return a + b
+
+# Function call
+sum_result = add(5, 7)
+print(sum_result)  # Output: 12
